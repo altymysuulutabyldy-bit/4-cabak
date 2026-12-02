@@ -1,0 +1,19 @@
+.px{
+    font-size: 100px;
+}
+.persent{
+    width: 50%;
+    background-color: aquamarine;
+}
+.perend{
+    font-size: 20px;
+}
+.child{
+    font-size: 2em;
+}
+.perend2{
+    font-size: 40px;
+}
+.child2{
+    font-size: 2rem;
+}
